@@ -1,0 +1,1 @@
+# Would-you-prefer-this-as-a-new-config-option-or-automatic-behavior-
